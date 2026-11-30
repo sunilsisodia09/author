@@ -40,36 +40,43 @@ export default function AboutPage() {
     <main className="bg-[#faf9f6] text-[#29251f]">
 
       {/* HERO BACKGROUND - HALF SCREEN */}
-      <section className="relative flex min-h-[50vh] items-center justify-center overflow-hidden md:min-h-[55vh]">
+    
+<section className="relative flex min-h-[65vh] w-full items-center justify-center overflow-hidden md:min-h-[75vh] lg:min-h-[85vh]">
 
-        <Image
-          src="/images/author/author-profile.jpg"
-          alt="Author background"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-center"
-        />
+  {/* Full Section Background Image */}
+  <Image
+    src="/images/author/e.jpg"
+    alt="Author background"
+    fill
+    priority
+    sizes="100vw"
+    className="object-cover object-center"
+  />
 
-        <div className="absolute inset-0 bg-black/55" />
+  {/* Dark Overlay */}
+  <div className="absolute inset-0 bg-black/55" />
 
-        <div className="relative z-10 mx-auto max-w-4xl px-6 py-20 text-center text-white">
-          <p className="mb-5 text-xs font-semibold uppercase tracking-[0.4em] text-[#e0bd83]">
-            Discover My Story
-          </p>
+  {/* Content */}
+  <div className="relative z-10 mx-auto w-full max-w-4xl px-6 py-24 text-center text-white md:py-32">
 
-          <h1 className="font-serif text-5xl leading-tight md:text-7xl">
-            About the Author
-          </h1>
+    <p className="mb-5 text-xs font-semibold uppercase tracking-[0.4em] text-[#e0bd83]">
+      Discover My Story
+    </p>
 
-          <p className="mx-auto mt-6 max-w-2xl text-sm leading-8 text-white/85 md:text-base">
-            Every story has a soul, every word has a meaning,
-            and every journey begins with a single thought.
-          </p>
+    <h1 className="font-serif text-5xl leading-tight md:text-7xl">
+      About the Author
+    </h1>
 
-          <div className="mx-auto mt-8 h-[2px] w-16 bg-[#c49a5a]" />
-        </div>
-      </section>
+    <p className="mx-auto mt-6 max-w-2xl text-sm leading-8 text-white/85 md:text-base">
+      Every story has a soul, every word has a meaning,
+      and every journey begins with a single thought.
+    </p>
+
+    <div className="mx-auto mt-8 h-[2px] w-16 bg-[#c49a5a]" />
+
+  </div>
+</section>
+
 
       {/* AUTHOR INTRODUCTION */}
       <section className="px-6 py-20 md:px-12 md:py-28">
@@ -80,7 +87,7 @@ export default function AboutPage() {
 
             <div className="relative aspect-[4/5] overflow-hidden bg-[#e9e3d9]">
               <Image
-                src="/images/author/author-profile.jpg"
+                src="/images/author/c.jpg"
                 alt="Portrait of the author"
                 fill
                 sizes="(max-width: 768px) 100vw, 450px"

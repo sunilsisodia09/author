@@ -8,7 +8,7 @@ export const books: Book[] = [
     category: "Personal Growth",
     description:
       "A thoughtful journey into discovering purpose, peace and the beauty of everyday life.",
-    image: "/images/books/book-1.jpg",
+    image: "/images/books/a.jpeg",
     year: "2025",
   },
   {
@@ -18,7 +18,7 @@ export const books: Book[] = [
     category: "Poetry",
     description:
       "A collection of heartfelt poems about love, memories and human emotions.",
-    image: "/images/books/book-2.jpg",
+    image: "/images/books/b.jpeg",
     year: "2024",
   },
   {
@@ -28,7 +28,7 @@ export const books: Book[] = [
     category: "Fiction",
     description:
       "An inspiring story about dreams, courage and finding your own path.",
-    image: "/images/books/book-3.jpg",
+     image: "/images/books/c.jpeg",
     year: "2023",
   },
 ];
