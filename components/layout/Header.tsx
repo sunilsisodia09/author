@@ -36,14 +36,12 @@ export default function Header() {
           className="group flex shrink-0 flex-col"
         >
           <span className="font-serif text-3xl font-bold tracking-wide text-[#35232a] transition-all duration-500 group-hover:translate-x-1 group-hover:text-[#74243a] sm:text-4xl">
-            Author
-            <span className="text-[#c5a16a] transition-colors duration-300 group-hover:text-[#74243a]">
-              .
-            </span>
+            Smita Gupta
+           
           </span>
 
           <span className="mt-0.5 text-[9px] font-semibold uppercase tracking-[0.32em] text-[#77736c] transition-all duration-500 group-hover:tracking-[0.4em] group-hover:text-[#74243a] sm:text-[10px]">
-            Writer & Storyteller
+            WRITER | POET | STORYTELLER
           </span>
         </Link>
 
@@ -73,7 +71,7 @@ export default function Header() {
         >
           <span className="absolute inset-0 -translate-x-full bg-[#c5a16a] transition-transform duration-500 group-hover:translate-x-0" />
 
-          <span className="relative z-10 transition-colors duration-300 group-hover:text-[#35232a]">
+          <span className="relative z-10 transition-colors duration-300 group-hover:text-[#90682 65042]">
             Get In Touch
           </span>
 

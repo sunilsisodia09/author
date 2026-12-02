@@ -24,7 +24,7 @@ export default function Hero() {
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#b58a4b]/30 bg-white/70 px-4 py-2">
             <Sparkles size={13} className="text-[#b58a4b]" />
             <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#8c6838] sm:text-xs">
-              Author · Writer · Storyteller
+             AUTHOR | WRITER | POET | STORYTELLER
             </span>
           </div>
 

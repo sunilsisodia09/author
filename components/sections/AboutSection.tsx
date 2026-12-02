@@ -100,7 +100,7 @@ export default function AboutSection() {
           <div className="absolute bottom-10 right-0 z-20 flex items-center gap-2 rounded-full border border-[#b58a4b]/25 bg-white px-4 py-3 shadow-xl sm:-right-2">
             <Feather size={18} className="text-[#b58a4b]" />
             <span className="text-xs font-semibold text-[#35232a]">
-              Writer & Storyteller
+        WRITER | POET | STORYTELLER
             </span>
           </div>
 
