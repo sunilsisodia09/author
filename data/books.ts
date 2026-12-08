@@ -18,7 +18,7 @@ export const books: Book[] = [
     category: "",
     description:
       "A collection of heartfelt poems about love, memories and human emotions.",
-    image: "/images/books/d.jpeg",
+    image: "/images/books/d.png",
     year: "2024",
   },
   {
