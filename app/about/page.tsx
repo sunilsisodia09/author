@@ -87,7 +87,7 @@ export default function AboutPage() {
 
             <div className="relative aspect-[4/5] overflow-hidden bg-[#e9e3d9]">
               <Image
-                src="/images/author/c.jpg"
+                src="/images/author/b.jpg"
                 alt="Portrait of the author"
                 fill
                 sizes="(max-width: 768px) 100vw, 450px"
