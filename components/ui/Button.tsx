@@ -20,9 +20,14 @@ export default function Button({
 }: ButtonProps) {
   const [pressed, setPressed] = useState(false);
 
+  const isExternal =
+    href.startsWith("https://") || href.startsWith("http://");
+
   return (
     <Link
       href={href}
+      target={isExternal ? "_blank" : undefined}
+      rel={isExternal ? "noopener noreferrer" : undefined}
       onClick={() => {
         setPressed(true);
         window.setTimeout(() => setPressed(false), 180);
@@ -39,7 +44,8 @@ export default function Button({
             ? "border border-[#74243a] bg-transparent text-[#74243a] hover:bg-[#74243a] hover:text-white"
             : "border border-[#74243a] bg-[#74243a] text-white hover:border-[#35232a] hover:bg-[#35232a]"
         }
-        hover:-translate-y-1 hover:shadow-[0_12px_25px_rgba(116,36,58,0.2)]
+        hover:-translate-y-1
+        hover:shadow-[0_12px_25px_rgba(116,36,58,0.2)]
         active:translate-y-0 active:scale-95
         ${pressed ? "scale-95" : ""}
         ${className}

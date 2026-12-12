@@ -1,3 +1,4 @@
+
 import { Book } from "@/types/book";
 
 export const books: Book[] = [
@@ -10,6 +11,7 @@ export const books: Book[] = [
       "A thoughtful journey into discovering purpose, peace and the beauty of everyday life.",
     image: "/images/books/a.jpeg",
     year: "2025",
+    buyLink: "https://www.amazon.in/dp/B0HP8C6G78",
   },
   {
     id: 2,
@@ -20,6 +22,7 @@ export const books: Book[] = [
       "A collection of heartfelt poems about love, memories and human emotions.",
     image: "/images/books/d.png",
     year: "2024",
+    buyLink: "",
   },
   {
     id: 3,
@@ -28,7 +31,8 @@ export const books: Book[] = [
     category: "",
     description:
       "An inspiring story about dreams, courage and finding your own path.",
-     image: "/images/books/c.jpeg",
+    image: "/images/books/c.jpeg",
     year: "2023",
+    buyLink: "https://www.amazon.in/dp/B0HPBHM3MK",
   },
 ];
