@@ -6,4 +6,5 @@ export interface Book {
   description: string;
   image: string;
   year: string;
+  buyLink?: string;
 }
