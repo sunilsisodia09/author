@@ -35,15 +35,15 @@ export const books: Book[] = [
     year: "2023",
     buyLink: "https://www.amazon.in/dp/B0HPBHM3MK",
   },
-  {
-    id: 4,
-    slug: "From Hotel Lobby to Cruise Deck by Smita Gupta.",
-    title: "Beyond The Horizon",
-    category: "",
-    description:
-      "A practical career guide that helps hospitality students and professionals launch and grow their careers in both land-based hotels and onboard cruise ships.",
-    image: "/images/books/e.jpeg",
-    year: "2026",
-    buyLink: "https://www.amazon.in/dp/B0HVWZTQKY",
-  },
+{
+  id: 4,
+  slug: "from-hotel-lobby-to-cruise-deck",
+  title: "From Hotel Lobby to Cruise Deck",
+  category: "",
+  description:
+    "A practical career guide that helps hospitality students and professionals launch and grow their careers in both land-based hotels and onboard cruise ships.",
+  image: "/images/books/e.jpeg",
+  year: "2026",
+  buyLink: "https://www.amazon.in/dp/B0HVWZTQKY",
+},
 ];
