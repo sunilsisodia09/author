@@ -21,8 +21,8 @@ export const books: Book[] = [
     description:
       "A collection of heartfelt poems about love, memories and human emotions.",
     image: "/images/books/d.png",
-    year: "2024",
-    buyLink: "",
+    year: "2026",
+    buyLink: "https://www.amazon.in/dp/B0HVWS9FNQ",
   },
   {
     id: 3,
@@ -34,5 +34,16 @@ export const books: Book[] = [
     image: "/images/books/c.jpeg",
     year: "2023",
     buyLink: "https://www.amazon.in/dp/B0HPBHM3MK",
+  },
+  {
+    id: 4,
+    slug: "From Hotel Lobby to Cruise Deck by Smita Gupta.",
+    title: "Beyond The Horizon",
+    category: "",
+    description:
+      "A practical career guide that helps hospitality students and professionals launch and grow their careers in both land-based hotels and onboard cruise ships.",
+    image: "/images/books/e.jpeg",
+    year: "2026",
+    buyLink: "https://www.amazon.in/dp/B0HVWZTQKY",
   },
 ];
